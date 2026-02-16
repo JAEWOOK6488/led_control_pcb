@@ -1,0 +1,25 @@
+# KiCad backup files
+*-backups/
+
+# KiCad local settings (user-specific)
+*.kicad_prl
+
+# Netlist files (generated)
+*.net
+
+# Gerber/drill output
+*-gerbers/
+*-output/
+fabrication/
+
+# KiCad lock files
+*.lck
+
+# KiCad temp files
+*~
+\#*\#
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
